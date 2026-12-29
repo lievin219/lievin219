@@ -6,13 +6,20 @@ I'm a sofware developer. I am passionate Transforming Current Problems into a so
 I Am always decerning about every small decision i take 
 
 🛠️Technical Skills
+
 Languages: JavaScript, TypeScript,
+
 Frameworks & Libraries: React, Next.js, Node.js, 
+
 Tools & Platforms: GitHub, Figma, Slack, Vercel,Slack
+
 🌱 Currently Learning
 Spring boot, Java, c
+
 🚀Professional Goals
-Career Development: I am dedicated to advancing my career in software development, 
+Career Development: I am dedicated to advancing my career in software development
+
+
 Continuous Learning: Committed to ongoing professional development by staying updated with the latest tech trends and advancing my coding skills. 
 
 
